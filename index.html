@@ -62,11 +62,12 @@ Für die Nutzung der Kernfunktionen ist kein Benutzerkonto erforderlich.
 <h2>1. Verantwortlicher und Kontakt</h2>
 
 <p>
-Verantwortlich für Quick Log:
+Verantwortlich für die Datenverarbeitung im Zusammenhang mit Quick Log:
 </p>
 
 <p>
-OneMoreTapApps<br>
+Marco Karl<br>
+Entwicklername: OneMoreTapApps<br>
 E-Mail:
 <a href="mailto:OneMoreTap@pm.me">OneMoreTap@pm.me</a>
 </p>
@@ -75,174 +76,335 @@ E-Mail:
 <h2>2. Lokale Speicherung von App-Daten</h2>
 
 <p>
-Vom Nutzer angelegte Ereignisse sowie die dazugehörigen
-Protokolleinträge und Zeitstempel werden lokal auf dem Gerät gespeichert.
+Quick Log ermöglicht es Nutzern, selbst definierte Ereignisse anzulegen
+und diese mit Zeitstempeln zu protokollieren.
 </p>
 
 <p>
-Diese Daten werden für die Kernfunktionen von Quick Log nicht
-automatisch auf einen Server des App-Anbieters übertragen.
-</p>
-
-
-<h2>3. Backups</h2>
-
-<p>
-Quick Log ermöglicht dem Nutzer, ein Backup seiner App-Daten
-zu erstellen und ein vorhandenes Backup wiederherzustellen.
+Die vom Nutzer angelegten Ereignisse, deren Bezeichnungen und Symbole
+sowie die zugehörigen Protokolleinträge und Zeitstempel werden lokal
+auf dem Gerät in der App-Datenbank gespeichert.
 </p>
 
 <p>
-Die Auswahl des Speicherorts und die weitere Verwaltung der
-Backup-Datei erfolgen durch den Nutzer über die Funktionen des
-Android-Betriebssystems.
+Diese Inhalte werden für die Kernfunktionen von Quick Log nicht
+automatisch an den Entwickler oder an ein eigenes Cloud-Backend
+übertragen.
+</p>
+
+<p>
+Für die Kernfunktionen ist weder eine Registrierung noch die Einrichtung
+eines Benutzerkontos erforderlich.
 </p>
 
 
-<h2>4. CSV-Export</h2>
+<h2>3. Android-Systembackup</h2>
+
+<p>
+Das automatische Android-Systembackup für die App ist deaktiviert.
+Quick Log verwendet für die kontrollierte Sicherung und
+Wiederherstellung der App-Daten die nachfolgend beschriebene
+Backup-Funktion innerhalb der App.
+</p>
+
+
+<h2>4. Backup und Wiederherstellung</h2>
+
+<p>
+Quick Log ermöglicht es dem Nutzer, ein Backup der gespeicherten
+Ereignisse und Protokolleinträge als JSON-Datei zu erstellen und
+ein zuvor erstelltes Backup wiederherzustellen.
+</p>
+
+<p>
+Das Backup enthält die zur Wiederherstellung erforderlichen
+App-Daten, insbesondere Ereignisnamen, Symbole, Zeitstempel und
+technische Identifikationswerte.
+</p>
+
+<p>
+Der Nutzer wählt den Speicherort der Backup-Datei über die Funktionen
+des Android-Betriebssystems selbst aus. Quick Log lädt die Backup-Datei
+nicht automatisch auf einen Server des Entwicklers hoch.
+</p>
+
+<p>
+Extern gespeicherte Backup-Dateien unterliegen nach ihrer Erstellung
+der Kontrolle des Nutzers und gegebenenfalls den Datenschutzbedingungen
+des vom Nutzer gewählten Speicheranbieters.
+</p>
+
+
+<h2>5. CSV-Export und Teilen von Daten</h2>
 
 <p>
 Protokolldaten können als CSV-Datei exportiert werden.
-Die Datei wird lokal erstellt und kann anschließend über die
-Android-Teilen-Funktion an eine vom Nutzer ausgewählte Anwendung
-weitergegeben werden.
+Der Export kann insbesondere den Namen des Ereignisses, Datum,
+Uhrzeit und den zugehörigen Zeitstempel enthalten.
 </p>
 
 <p>
-Quick Log überträgt CSV-Dateien nicht selbstständig an einen
-externen Empfänger.
-</p>
-
-
-<h2>5. Werbung und Google AdMob</h2>
-
-<p>
-Die kostenlose Version von Quick Log kann Werbung über
-Google AdMob anzeigen, einen Dienst von Google.
+Die CSV-Datei wird durch Quick Log lokal erstellt und kann anschließend
+über die Teilen-Funktion des Android-Betriebssystems an eine vom Nutzer
+ausgewählte Anwendung weitergegeben werden.
 </p>
 
 <p>
-Im Zusammenhang mit der Bereitstellung von Werbung können
-Google und angebundene Werbepartner Informationen verarbeiten,
-die beispielsweise für die Bereitstellung, Messung und
-Personalisierung von Werbung verwendet werden.
+Quick Log wählt keinen externen Empfänger selbstständig aus.
+Eine Weitergabe erfolgt erst aufgrund einer entsprechenden Aktion
+und Auswahl des Nutzers.
 </p>
 
 <p>
-Soweit eine Einwilligung erforderlich ist, wird diese über eine
-Consent-Lösung von Google abgefragt. Die verfügbaren
-Auswahlmöglichkeiten hängen unter anderem von der Region des
-Nutzers und den geltenden Datenschutzanforderungen ab.
-</p>
-
-<p>
-Weitere Informationen über die Verarbeitung von Daten durch Google:
-</p>
-
-<p>
-<a href="https://policies.google.com/privacy">
-Google Datenschutzerklärung
-</a>
+Nach der Weitergabe gelten gegebenenfalls zusätzlich die
+Datenschutzbestimmungen der durch den Nutzer ausgewählten Anwendung
+oder des jeweiligen Dienstanbieters.
 </p>
 
 
-<h2>6. Werbefreie Version und Google Play Billing</h2>
+<h2>6. Internetzugriff und externe Google-Dienste</h2>
 
 <p>
-Quick Log bietet einen einmaligen In-App-Kauf zur Entfernung
-von Werbung an.
+Quick Log verfügt über eine Internetberechtigung. Diese wird insbesondere
+für eingebundene Google-Dienste für Werbung, Einwilligungsverwaltung
+und In-App-Käufe benötigt.
 </p>
 
 <p>
-Die Kaufabwicklung erfolgt über Google Play.
-Dabei können für die Durchführung und Verwaltung des Kaufs
-Daten durch Google verarbeitet werden.
-</p>
-
-<p>
-Quick Log erhält Informationen über den Kaufstatus, um festzustellen,
-ob die werbefreie Nutzung freigeschaltet werden soll.
-Vollständige Zahlungsdaten wie Kreditkartendaten werden von
-Quick Log nicht verarbeitet oder gespeichert.
+Die lokal gespeicherten Ereignisse und Protokolleinträge werden dadurch
+nicht automatisch an den Entwickler übertragen.
 </p>
 
 
-<h2>7. Premium-Nutzer</h2>
+<h2>7. Werbung und Google Mobile Ads (AdMob)</h2>
 
 <p>
-Nach erfolgreicher Freischaltung der werbefreien Version wird
-innerhalb von Quick Log keine Werbung angezeigt.
-</p>
-
-
-<h2>8. Berechtigungen und externe Dienste</h2>
-
-<p>
-Quick Log verwendet externe Plattformdienste nur soweit diese
-für die jeweils angebotene Funktion erforderlich sind.
-Dazu gehören insbesondere Google-Dienste für Werbung,
-Einwilligungsverwaltung und In-App-Käufe.
-</p>
-
-
-<h2>9. Löschung lokaler Daten</h2>
-
-<p>
-Vom Nutzer erstellte Ereignisse und einzelne Protokolleinträge
-können innerhalb der App gelöscht werden.
+Die kostenlose Version von Quick Log kann Werbung über Google Mobile Ads
+(AdMob) anzeigen. Dieser Dienst wird von Google bereitgestellt.
 </p>
 
 <p>
-Darüber hinaus können lokal gespeicherte App-Daten durch das
-Löschen der App beziehungsweise über die entsprechenden
-Android-Systemfunktionen entfernt werden.
+Im Zusammenhang mit der Bereitstellung von Werbung können durch Google
+und gegebenenfalls eingebundene Werbepartner Informationen verarbeitet
+werden. Die Verarbeitung kann insbesondere der Bereitstellung,
+Auslieferung, Sicherheit, Messung und, soweit zulässig, Personalisierung
+von Werbung dienen.
 </p>
 
 <p>
-Extern gespeicherte Backup- oder exportierte CSV-Dateien werden
-nicht automatisch mit den App-Daten gelöscht. Diese Dateien
-müssen vom Nutzer am jeweiligen Speicherort separat gelöscht werden.
-</p>
-
-
-<h2>10. Übermittlung an Dritte</h2>
-
-<p>
-Die lokal gespeicherten Ereignis- und Protokolldaten werden
-durch Quick Log nicht automatisch an den App-Anbieter übertragen.
+Art und Umfang der Datenverarbeitung können insbesondere vom Standort
+beziehungsweise der Region des Nutzers, dem Einwilligungsstatus,
+den Geräteeinstellungen sowie der von Google bereitgestellten
+Werbekonfiguration abhängen.
 </p>
 
 <p>
-Beim Einsatz externer Dienste, insbesondere Google AdMob,
-Consent-Diensten und Google Play Billing, kann jedoch eine
-Datenverarbeitung durch die jeweiligen Anbieter entsprechend
-deren Datenschutzbestimmungen erfolgen.
-</p>
-
-
-<h2>11. Änderungen dieser Datenschutzerklärung</h2>
-
-<p>
-Diese Datenschutzerklärung kann angepasst werden, wenn sich
-Funktionen der App oder die verwendeten Dienste ändern.
-Die jeweils aktuelle Version wird auf dieser Seite veröffentlicht.
-</p>
-
-
-<h2>12. Kontakt</h2>
-
-<p>
-Bei Fragen zum Datenschutz oder zu Quick Log:
+Diese Verarbeitung erfolgt durch die jeweils beteiligten externen
+Anbieter nach deren eigenen Datenschutzbedingungen.
 </p>
 
 <p>
+Weitere Informationen zur Datenverarbeitung durch Google sind in der
+<a href="https://policies.google.com/privacy"
+   target="_blank"
+   rel="noopener noreferrer">Datenschutzerklärung von Google</a>
+verfügbar.
+</p>
+
+
+<h2>8. Einwilligungsverwaltung mit Google User Messaging Platform</h2>
+
+<p>
+Quick Log verwendet die Google User Messaging Platform (UMP),
+um erforderliche Informationen zur Einwilligung für Werbeanfragen
+zu verwalten.
+</p>
+
+<p>
+Beim Start der App können die von der Google User Messaging Platform
+bereitgestellten Einwilligungsinformationen aktualisiert werden.
+Soweit erforderlich, kann ein von Google bereitgestelltes
+Einwilligungsformular angezeigt werden.
+</p>
+
+<p>
+Quick Log fordert Werbung nur an, wenn der von der Google User
+Messaging Platform ermittelte Status dies erlaubt.
+</p>
+
+<p>
+Die verfügbaren Auswahlmöglichkeiten und die Darstellung eines
+Einwilligungsformulars können unter anderem von der Region des
+Nutzers, dem bisherigen Einwilligungsstatus und den geltenden
+Anforderungen abhängen.
+</p>
+
+
+<h2>9. Werbefreie Nutzung und Google Play Billing</h2>
+
+<p>
+Quick Log bietet einen einmaligen In-App-Kauf an, mit dem Werbung
+dauerhaft entfernt werden kann.
+</p>
+
+<p>
+Die Kaufabwicklung erfolgt über Google Play. Google verarbeitet dabei
+die für die Durchführung und Verwaltung des Kaufs erforderlichen Daten
+nach den Bedingungen und Datenschutzbestimmungen von Google.
+</p>
+
+<p>
+Quick Log fragt Informationen zum Kaufstatus ab, um festzustellen,
+ob der Nutzer über eine gültige Freischaltung der werbefreien
+Version verfügt.
+</p>
+
+<p>
+Quick Log verarbeitet oder speichert keine vollständigen Zahlungsdaten
+wie Kreditkarten- oder Bankdaten. Die eigentliche Zahlungsabwicklung
+erfolgt über Google Play.
+</p>
+
+<p>
+Ein abgeschlossener und gültiger Kauf der werbefreien Version wird
+durch die App berücksichtigt. Bestehende Käufe können über Google Play
+abgefragt werden, damit die entsprechende Berechtigung nach einem
+erneuten Start der App wieder erkannt werden kann.
+</p>
+
+
+<h2>10. Werbefreie Nutzer</h2>
+
+<p>
+Nach erfolgreicher Freischaltung der werbefreien Version zeigt
+Quick Log keine Werbung innerhalb der App an.
+</p>
+
+<p>
+Die Verbindung zu Google Play kann weiterhin erforderlich sein,
+um einen bestehenden Kaufstatus zu ermitteln beziehungsweise
+zu bestätigen.
+</p>
+
+
+<h2>11. Berechtigungen</h2>
+
+<p>
+Quick Log verwendet nur Berechtigungen beziehungsweise
+Android-Plattformfunktionen, die für die angebotenen Funktionen oder
+die eingebundenen Dienste erforderlich sind.
+</p>
+
+<p>
+Dazu gehören insbesondere der Internetzugriff für externe
+Google-Dienste sowie Android-Systemfunktionen zur Auswahl,
+Speicherung und Freigabe von Backup- und Exportdateien.
+</p>
+
+
+<h2>12. Löschung von Daten</h2>
+
+<p>
+Vom Nutzer erstellte Ereignisse und Protokolleinträge können innerhalb
+von Quick Log gelöscht werden.
+</p>
+
+<p>
+Beim Löschen eines Ereignisses werden auch die diesem Ereignis
+zugeordneten Protokolleinträge aus der lokalen App-Datenbank entfernt.
+</p>
+
+<p>
+Die lokal gespeicherten App-Daten können darüber hinaus durch das
+Löschen der App beziehungsweise über entsprechende Funktionen des
+Android-Betriebssystems entfernt werden.
+</p>
+
+<p>
+Bereits außerhalb des App-Speichers abgelegte Backup-Dateien oder
+über die Teilen-Funktion weitergegebene CSV-Dateien werden dadurch
+nicht automatisch gelöscht. Diese Dateien müssen vom Nutzer am
+jeweiligen Speicherort beziehungsweise innerhalb der jeweiligen
+Empfängeranwendung separat verwaltet oder gelöscht werden.
+</p>
+
+
+<h2>13. Übermittlung und Verarbeitung durch Dritte</h2>
+
+<p>
+Die für die Kernfunktion lokal gespeicherten Ereignis- und
+Protokolldaten werden von Quick Log nicht automatisch an den
+Entwickler oder ein eigenes Quick-Log-Backend übertragen.
+</p>
+
+<p>
+Unabhängig davon können Daten beim Einsatz externer Plattformdienste,
+insbesondere Google Mobile Ads, Google User Messaging Platform und
+Google Play Billing, durch Google und gegebenenfalls weitere an der
+Werbebereitstellung beteiligte Anbieter verarbeitet werden.
+</p>
+
+<p>
+Für die Datenverarbeitung durch solche externen Anbieter gelten
+deren jeweilige Datenschutzinformationen und Bedingungen.
+</p>
+
+
+<h2>14. Speicherdauer</h2>
+
+<p>
+Die vom Nutzer in Quick Log angelegten Ereignisse und
+Protokolleinträge bleiben grundsätzlich lokal gespeichert, bis sie
+durch den Nutzer gelöscht, durch eine Wiederherstellung ersetzt oder
+die entsprechenden App-Daten vom Gerät entfernt werden.
+</p>
+
+<p>
+Auf außerhalb von Quick Log gespeicherte Backup- und Exportdateien
+hat der Entwickler keinen direkten Zugriff. Die Verwaltung und
+Löschung solcher Dateien erfolgt durch den Nutzer.
+</p>
+
+<p>
+Für Daten, die durch externe Dienste wie Google verarbeitet werden,
+gelten die jeweiligen Speicher- und Löschregelungen des betreffenden
+Anbieters.
+</p>
+
+
+<h2>15. Datenschutzanfragen</h2>
+
+<p>
+Bei Fragen zur Verarbeitung personenbezogener Daten im Zusammenhang
+mit Quick Log kann der Nutzer den Verantwortlichen unter folgender
+Adresse kontaktieren:
+</p>
+
+<p>
+Marco Karl<br>
+E-Mail:
 <a href="mailto:OneMoreTap@pm.me">OneMoreTap@pm.me</a>
 </p>
 
 
+<h2>16. Änderungen dieser Datenschutzerklärung</h2>
+
+<p>
+Diese Datenschutzerklärung kann angepasst werden, wenn sich die
+Funktionen von Quick Log, die verwendeten externen Dienste oder
+die damit verbundenen Datenverarbeitungen ändern.
+</p>
+
+<p>
+Die jeweils aktuelle Fassung wird auf dieser Seite veröffentlicht.
+</p>
+
+
 <footer>
-Stand: 22. November 2026<br>
-Quick Log – OneMoreTapApps
+Stand: 23. November 2026<br>
+Quick Log<br>
+Verantwortlicher: Marco Karl<br>
+Entwicklername: OneMoreTapApps
 </footer>
 
 </body>
